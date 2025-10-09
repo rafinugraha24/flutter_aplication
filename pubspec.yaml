@@ -61,6 +61,10 @@ flutter:
   assets:
     - gambar/Abelard de fierte.jpg
     - gambar/Amaryllis.jpg
+    - gambar/card.jpg
+    - gambar/ex3.png
+    - gambar/ex4.png
+    - gambar/figure.png
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
